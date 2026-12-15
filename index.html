@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#ff5a3c">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toymart</title>
@@ -431,6 +432,9 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 
   renderChips(); renderGrid(); renderCart();
 })();
+  if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/sw.js');
+}
 </script>
 </body>
 </html>
